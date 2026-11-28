@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/lang-zh-active.svg" width="220" height="64" alt="简体中文（当前）">
+  <a href="https://github.com/parker-pitt"><img src="assets/lang-zh-active.svg" width="220" height="64" alt="简体中文（当前）"></a>
   &nbsp;&nbsp;
   <a href="https://github.com/parker-pitt/parker-pitt/blob/main/README.en.md"><img src="assets/lang-en-link.svg" width="220" height="64" alt="Switch to English"></a>
 </p>

@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/parker-pitt/parker-pitt/blob/main/README.md"><img src="assets/lang-zh-link.svg" width="220" height="64" alt="切换到简体中文"></a>
+  <a href="https://github.com/parker-pitt"><img src="assets/lang-zh-link.svg" width="220" height="64" alt="切换到简体中文"></a>
   &nbsp;&nbsp;
-  <img src="assets/lang-en-active.svg" width="220" height="64" alt="English (current)">
+  <a href="https://github.com/parker-pitt/parker-pitt/blob/main/README.en.md"><img src="assets/lang-en-active.svg" width="220" height="64" alt="English (current)"></a>
 </p>
 
 ## The strategist who never leads the troops
