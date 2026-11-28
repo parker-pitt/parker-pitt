@@ -149,6 +149,13 @@
 
 <br>
 
+## 开源分享
+
+- [vps-qga-guard](https://github.com/parker-pitt/vps-qga-guard)：面向 Debian / Ubuntu KVM VPS 的轻量检测工具。Claude Code 编写，Codex 对照运行脚本复核并验证发布版。
+- [从伪装的内核线程追到 QEMU Guest Agent](https://github.com/parker-pitt/vps-qga-guard/blob/main/docs/postmortem-zh.md)：根据事发主机归档日志，复核 `guest-exec`、systemd 启动和防火墙丢包的时间线。
+
+<br>
+
 ## 🔗 其他入口
 
 <p align="center">

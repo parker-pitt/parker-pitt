@@ -149,6 +149,13 @@ The review seat is an AI that makes mistakes. These really happened to Codex, al
 
 <br>
 
+## Open source
+
+- [vps-qga-guard](https://github.com/parker-pitt/vps-qga-guard) — Lightweight detection for Debian and Ubuntu KVM guests. Claude Code wrote the script, and Codex checked the public version against the deployed source and tested it.
+- [Tracing a disguised kernel thread back to QEMU Guest Agent](https://github.com/parker-pitt/vps-qga-guard/blob/main/docs/postmortem-zh.md) (Chinese) — A review of the affected guest’s archived logs, from `guest-exec` to the systemd service start and the firewall drops.
+
+<br>
+
 ## 🔗 Elsewhere
 
 <p align="center">
